@@ -1,0 +1,4 @@
+Label,Adware,Benign,Ransomware,SMSmalware,Scareware
+BENIGN,0,0,0,36,627
+MALWARE,0,0,0,0,675
+SCAREWARE,0,0,0,1899,0

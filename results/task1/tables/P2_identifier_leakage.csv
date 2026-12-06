@@ -1,0 +1,5 @@
+Inputs,Macro-F1 (random 70/30 split)
+Identifiers only,0.9278
+Measurement features only,0.627
+Capture time only,0.8723
+Destination port + protocol only,0.2379

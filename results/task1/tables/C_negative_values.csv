@@ -1,0 +1,8 @@
+Feature,negative_values
+Init_Win_bytes_backward,24178
+Init_Win_bytes_forward,20365
+Flow IAT Min,880
+min_seg_size_forward,30
+Fwd Header Length,24
+Fwd Header Length.1,24
+Bwd Header Length,23

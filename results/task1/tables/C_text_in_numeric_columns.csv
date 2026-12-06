@@ -1,0 +1,5 @@
+Column,Non-numeric values,Examples
+Flow IAT Min,1,"{""BENIGN"": 1}"
+Packet Length Std,2,"{""SCAREWARE"": 2}"
+CWE Flag Count,2,"{""SCAREWARE"": 2}"
+Fwd Avg Bytes/Bulk,1,"{""BENIGN"": 1}"

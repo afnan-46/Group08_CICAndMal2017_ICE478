@@ -1,0 +1,4 @@
+Rule,Rows left
+Drop rows with text in numeric columns,202494
+Drop rows without a target,202494
+Drop exact duplicates of features + target,193699

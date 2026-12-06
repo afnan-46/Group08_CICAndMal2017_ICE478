@@ -1,0 +1,575 @@
+{
+  "fingerprint": "ffd753e539",
+  "fingerprint_matches_task1": true,
+  "splits": [
+    {
+      "Protocol": "S",
+      "Train": 135589,
+      "Val": 29055,
+      "Test": 29055,
+      "Fingerprint": "c1df6ad2e5",
+      "Test Adware": 6750,
+      "Test Benign": 2025,
+      "Test Ransomware": 6742,
+      "Test SMSmalware": 6540,
+      "Test Scareware": 6998
+    },
+    {
+      "Protocol": "F",
+      "Train": 134909,
+      "Val": 18354,
+      "Test": 40436,
+      "Fingerprint": "0e234e128f",
+      "Test Adware": 9000,
+      "Test Benign": 4500,
+      "Test Ransomware": 9000,
+      "Test SMSmalware": 8936,
+      "Test Scareware": 9000
+    }
+  ],
+  "protocol_F_families": [
+    {
+      "family": "Ewind",
+      "part": "test",
+      "class": "Adware"
+    },
+    {
+      "family": "Feiwo",
+      "part": "test",
+      "class": "Adware"
+    },
+    {
+      "family": "Dowgin",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Gooligan",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Kemoge",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Koodous",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Mobidash",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Shuanet",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Youmi",
+      "part": "train",
+      "class": "Adware"
+    },
+    {
+      "family": "Selfmite",
+      "part": "val",
+      "class": "Adware"
+    },
+    {
+      "family": "Benign2017",
+      "part": "test",
+      "class": "Benign"
+    },
+    {
+      "family": "Benign2015",
+      "part": "train",
+      "class": "Benign"
+    },
+    {
+      "family": "Benign2016",
+      "part": "val",
+      "class": "Benign"
+    },
+    {
+      "family": "Lockerpin",
+      "part": "test",
+      "class": "Ransomware"
+    },
+    {
+      "family": "RansomBO",
+      "part": "test",
+      "class": "Ransomware"
+    },
+    {
+      "family": "Charger",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "Jisut",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "Koler",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "Pletor",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "PornDroid",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "SVpeng",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "WannaLocker",
+      "part": "train",
+      "class": "Ransomware"
+    },
+    {
+      "family": "Simplocker",
+      "part": "val",
+      "class": "Ransomware"
+    },
+    {
+      "family": "FakeMart",
+      "part": "test",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Mazarbot",
+      "part": "test",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Beanbot",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Biige",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "FakeNotify",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Jifake",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Nandrobox",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Plankton",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "SMSsniffer",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Zsone",
+      "part": "train",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "Fakeinst",
+      "part": "val",
+      "class": "SMSmalware"
+    },
+    {
+      "family": "AVpass",
+      "part": "test",
+      "class": "Scareware"
+    },
+    {
+      "family": "AndroidDefender",
+      "part": "test",
+      "class": "Scareware"
+    },
+    {
+      "family": "AVforAndroid",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "AndroidSpy",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "FakeAV",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "FakeApp",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "FakeAppAL",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "FakeJobOffer",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "FakeTaoBao",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "Penetho",
+      "part": "train",
+      "class": "Scareware"
+    },
+    {
+      "family": "VirusShield",
+      "part": "val",
+      "class": "Scareware"
+    }
+  ],
+  "label_map": {
+    "0": "Adware",
+    "1": "Benign",
+    "2": "Ransomware",
+    "3": "SMSmalware",
+    "4": "Scareware"
+  },
+  "n_inputs": 46,
+  "results": [
+    {
+      "Protocol": "S",
+      "Model": "Logistic Regression",
+      "Features": 46,
+      "Train time (s)": 22.5,
+      "Predict time (s)": 0.04,
+      "Val macro-F1": 0.3986,
+      "Test Accuracy": 0.3855,
+      "Test Macro-F1": 0.3938,
+      "Test Weighted-F1": 0.3694,
+      "Test Macro-precision": 0.3879,
+      "Test Macro-recall": 0.4688,
+      "Test Recall Adware": 0.2849,
+      "Test Recall Benign": 0.9684,
+      "Test Recall Ransomware": 0.4356,
+      "Test Recall SMSmalware": 0.4503,
+      "Test Recall Scareware": 0.2049,
+      "Test ROC-AUC (OvR macro)": 0.7174
+    },
+    {
+      "Protocol": "S",
+      "Model": "Linear SVM",
+      "Features": 46,
+      "Train time (s)": 97.6,
+      "Predict time (s)": 0.03,
+      "Val macro-F1": 0.3882,
+      "Test Accuracy": 0.3802,
+      "Test Macro-F1": 0.3851,
+      "Test Weighted-F1": 0.362,
+      "Test Macro-precision": 0.384,
+      "Test Macro-recall": 0.4654,
+      "Test Recall Adware": 0.2686,
+      "Test Recall Benign": 0.9753,
+      "Test Recall Ransomware": 0.4371,
+      "Test Recall SMSmalware": 0.457,
+      "Test Recall Scareware": 0.1892,
+      "Test ROC-AUC (OvR macro)": 0.7104
+    },
+    {
+      "Protocol": "S",
+      "Model": "k-NN",
+      "Features": 46,
+      "Train time (s)": 0.0,
+      "Predict time (s)": 26.11,
+      "Val macro-F1": 0.5626,
+      "Test Accuracy": 0.5392,
+      "Test Macro-F1": 0.558,
+      "Test Weighted-F1": 0.5382,
+      "Test Macro-precision": 0.5479,
+      "Test Macro-recall": 0.575,
+      "Test Recall Adware": 0.5262,
+      "Test Recall Benign": 0.7916,
+      "Test Recall Ransomware": 0.6175,
+      "Test Recall SMSmalware": 0.495,
+      "Test Recall Scareware": 0.4447,
+      "Test ROC-AUC (OvR macro)": 0.8144
+    },
+    {
+      "Protocol": "S",
+      "Model": "Decision Tree",
+      "Features": 46,
+      "Train time (s)": 11.2,
+      "Predict time (s)": 0.02,
+      "Val macro-F1": 0.5685,
+      "Test Accuracy": 0.5482,
+      "Test Macro-F1": 0.5661,
+      "Test Weighted-F1": 0.5454,
+      "Test Macro-precision": 0.5529,
+      "Test Macro-recall": 0.5866,
+      "Test Recall Adware": 0.5289,
+      "Test Recall Benign": 0.8168,
+      "Test Recall Ransomware": 0.639,
+      "Test Recall SMSmalware": 0.5269,
+      "Test Recall Scareware": 0.4215,
+      "Test ROC-AUC (OvR macro)": 0.7939
+    },
+    {
+      "Protocol": "S",
+      "Model": "Random Forest",
+      "Features": 46,
+      "Train time (s)": 119.9,
+      "Predict time (s)": 3.07,
+      "Val macro-F1": 0.6557,
+      "Test Accuracy": 0.6369,
+      "Test Macro-F1": 0.6499,
+      "Test Weighted-F1": 0.6348,
+      "Test Macro-precision": 0.6374,
+      "Test Macro-recall": 0.6716,
+      "Test Recall Adware": 0.6421,
+      "Test Recall Benign": 0.8835,
+      "Test Recall Ransomware": 0.7513,
+      "Test Recall SMSmalware": 0.5489,
+      "Test Recall Scareware": 0.5324,
+      "Test ROC-AUC (OvR macro)": 0.8902
+    },
+    {
+      "Protocol": "S",
+      "Model": "XGBoost",
+      "Features": 46,
+      "Train time (s)": 76.3,
+      "Predict time (s)": 2.53,
+      "Val macro-F1": 0.6598,
+      "Test Accuracy": 0.64,
+      "Test Macro-F1": 0.6545,
+      "Test Weighted-F1": 0.6376,
+      "Test Macro-precision": 0.6421,
+      "Test Macro-recall": 0.6781,
+      "Test Recall Adware": 0.6354,
+      "Test Recall Benign": 0.9116,
+      "Test Recall Ransomware": 0.7508,
+      "Test Recall SMSmalware": 0.545,
+      "Test Recall Scareware": 0.5479,
+      "Test ROC-AUC (OvR macro)": 0.8942
+    },
+    {
+      "Protocol": "S",
+      "Model": "MLP",
+      "Features": 46,
+      "Train time (s)": 142.6,
+      "Predict time (s)": 0.14,
+      "Val macro-F1": 0.552,
+      "Test Accuracy": 0.5322,
+      "Test Macro-F1": 0.5479,
+      "Test Weighted-F1": 0.5267,
+      "Test Macro-precision": 0.5417,
+      "Test Macro-recall": 0.5749,
+      "Test Recall Adware": 0.4772,
+      "Test Recall Benign": 0.8331,
+      "Test Recall Ransomware": 0.6821,
+      "Test Recall SMSmalware": 0.4702,
+      "Test Recall Scareware": 0.4117,
+      "Test ROC-AUC (OvR macro)": 0.8323
+    },
+    {
+      "Protocol": "S",
+      "Model": "XGBoost (all 69 features)",
+      "Features": 71,
+      "Train time (s)": 115.5,
+      "Predict time (s)": 2.57,
+      "Val macro-F1": 0.6628,
+      "Test Accuracy": 0.6442,
+      "Test Macro-F1": 0.6589,
+      "Test Weighted-F1": 0.6419,
+      "Test Macro-precision": 0.6469,
+      "Test Macro-recall": 0.681,
+      "Test Recall Adware": 0.6458,
+      "Test Recall Benign": 0.9067,
+      "Test Recall Ransomware": 0.7565,
+      "Test Recall SMSmalware": 0.5459,
+      "Test Recall Scareware": 0.5504,
+      "Test ROC-AUC (OvR macro)": 0.8957
+    },
+    {
+      "Protocol": "F",
+      "Model": "Logistic Regression",
+      "Features": 46,
+      "Train time (s)": 28.1,
+      "Predict time (s)": 0.03,
+      "Val macro-F1": 0.372,
+      "Test Accuracy": 0.3645,
+      "Test Macro-F1": 0.3743,
+      "Test Weighted-F1": 0.3473,
+      "Test Macro-precision": 0.3588,
+      "Test Macro-recall": 0.4145,
+      "Test Recall Adware": 0.1933,
+      "Test Recall Benign": 0.8611,
+      "Test Recall Ransomware": 0.2217,
+      "Test Recall SMSmalware": 0.6018,
+      "Test Recall Scareware": 0.1946,
+      "Test ROC-AUC (OvR macro)": 0.695
+    },
+    {
+      "Protocol": "F",
+      "Model": "Linear SVM",
+      "Features": 46,
+      "Train time (s)": 55.9,
+      "Predict time (s)": 0.03,
+      "Val macro-F1": 0.3485,
+      "Test Accuracy": 0.3579,
+      "Test Macro-F1": 0.3683,
+      "Test Weighted-F1": 0.3421,
+      "Test Macro-precision": 0.3563,
+      "Test Macro-recall": 0.4063,
+      "Test Recall Adware": 0.1742,
+      "Test Recall Benign": 0.8387,
+      "Test Recall Ransomware": 0.2063,
+      "Test Recall SMSmalware": 0.593,
+      "Test Recall Scareware": 0.2192,
+      "Test ROC-AUC (OvR macro)": 0.6932
+    },
+    {
+      "Protocol": "F",
+      "Model": "k-NN",
+      "Features": 46,
+      "Train time (s)": 0.0,
+      "Predict time (s)": 25.77,
+      "Val macro-F1": 0.372,
+      "Test Accuracy": 0.422,
+      "Test Macro-F1": 0.4264,
+      "Test Weighted-F1": 0.4278,
+      "Test Macro-precision": 0.4746,
+      "Test Macro-recall": 0.4102,
+      "Test Recall Adware": 0.2918,
+      "Test Recall Benign": 0.3013,
+      "Test Recall Ransomware": 0.4661,
+      "Test Recall SMSmalware": 0.6062,
+      "Test Recall Scareware": 0.3857,
+      "Test ROC-AUC (OvR macro)": 0.7478
+    },
+    {
+      "Protocol": "F",
+      "Model": "Decision Tree",
+      "Features": 46,
+      "Train time (s)": 10.5,
+      "Predict time (s)": 0.02,
+      "Val macro-F1": 0.3876,
+      "Test Accuracy": 0.46,
+      "Test Macro-F1": 0.4548,
+      "Test Weighted-F1": 0.4591,
+      "Test Macro-precision": 0.4881,
+      "Test Macro-recall": 0.4452,
+      "Test Recall Adware": 0.4018,
+      "Test Recall Benign": 0.3091,
+      "Test Recall Ransomware": 0.5418,
+      "Test Recall SMSmalware": 0.6112,
+      "Test Recall Scareware": 0.3619,
+      "Test ROC-AUC (OvR macro)": 0.6963
+    },
+    {
+      "Protocol": "F",
+      "Model": "Random Forest",
+      "Features": 46,
+      "Train time (s)": 108.7,
+      "Predict time (s)": 2.21,
+      "Val macro-F1": 0.4231,
+      "Test Accuracy": 0.5023,
+      "Test Macro-F1": 0.5007,
+      "Test Weighted-F1": 0.5076,
+      "Test Macro-precision": 0.5513,
+      "Test Macro-recall": 0.4841,
+      "Test Recall Adware": 0.3987,
+      "Test Recall Benign": 0.3191,
+      "Test Recall Ransomware": 0.6113,
+      "Test Recall SMSmalware": 0.6334,
+      "Test Recall Scareware": 0.4582,
+      "Test ROC-AUC (OvR macro)": 0.8203
+    },
+    {
+      "Protocol": "F",
+      "Model": "XGBoost",
+      "Features": 46,
+      "Train time (s)": 7.0,
+      "Predict time (s)": 0.1,
+      "Val macro-F1": 0.4152,
+      "Test Accuracy": 0.4503,
+      "Test Macro-F1": 0.4757,
+      "Test Weighted-F1": 0.4558,
+      "Test Macro-precision": 0.4856,
+      "Test Macro-recall": 0.4761,
+      "Test Recall Adware": 0.2912,
+      "Test Recall Benign": 0.7053,
+      "Test Recall Ransomware": 0.3857,
+      "Test Recall SMSmalware": 0.6191,
+      "Test Recall Scareware": 0.3791,
+      "Test ROC-AUC (OvR macro)": 0.7717
+    },
+    {
+      "Protocol": "F",
+      "Model": "MLP",
+      "Features": 46,
+      "Train time (s)": 73.8,
+      "Predict time (s)": 0.14,
+      "Val macro-F1": 0.3783,
+      "Test Accuracy": 0.4154,
+      "Test Macro-F1": 0.433,
+      "Test Weighted-F1": 0.429,
+      "Test Macro-precision": 0.4739,
+      "Test Macro-recall": 0.4124,
+      "Test Recall Adware": 0.3038,
+      "Test Recall Benign": 0.3829,
+      "Test Recall Ransomware": 0.4333,
+      "Test Recall SMSmalware": 0.5605,
+      "Test Recall Scareware": 0.3813,
+      "Test ROC-AUC (OvR macro)": 0.7597
+    },
+    {
+      "Protocol": "F",
+      "Model": "XGBoost (all 69 features)",
+      "Features": 71,
+      "Train time (s)": 10.9,
+      "Predict time (s)": 0.1,
+      "Val macro-F1": 0.4238,
+      "Test Accuracy": 0.4504,
+      "Test Macro-F1": 0.4745,
+      "Test Weighted-F1": 0.456,
+      "Test Macro-precision": 0.4848,
+      "Test Macro-recall": 0.4738,
+      "Test Recall Adware": 0.2866,
+      "Test Recall Benign": 0.6818,
+      "Test Recall Ransomware": 0.4012,
+      "Test Recall SMSmalware": 0.6203,
+      "Test Recall Scareware": 0.379,
+      "Test ROC-AUC (OvR macro)": 0.7761
+    }
+  ],
+  "baseline_to_beat": {
+    "S": "XGBoost",
+    "F": "Random Forest"
+  }
+}

@@ -1,0 +1,9 @@
+Check,Value
+Columns with missing values,64
+Missing cells,377
+Infinite cells,0
+Features with negative values,7
+Constant features,8
+Near-constant features (>99.9% one value),5
+Exact duplicate rows (all columns),0
+Duplicate rows ignoring identifiers,94

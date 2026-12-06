@@ -1,0 +1,5 @@
+File,Rows,Columns,Target,Classes,Majority:minority,Exact duplicates (%),Missing cells,Has IP columns
+CIC-AndMal2017_preprocess.csv,202500,87,category,5,3.67,0.0,371,True
+CIC-AndMal2017_preprocess_v2.csv,426735,81,Binary_Label,2,1.84,0.0,0,False
+cic_maldroid_2020_dataset.csv,11598,471,Class,5,3.12,0.62,0,False
+drebin_dataset.csv,15036,216,class,2,1.7,51.71,0,False

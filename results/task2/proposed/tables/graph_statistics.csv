@@ -1,0 +1,7 @@
+Protocol,Part,Nodes,Edges (undirected),Mean degree,Isolated nodes,Same-class edges,Same-family edges
+S,train,135589,572337,8.44,3.6%,93.4%,88.9%
+S,val,29055,77403,5.33,10.1%,92.2%,85.8%
+S,test,29055,76904,5.29,10.2%,92.2%,86.0%
+F,train,134909,612313,9.08,1.8%,94.3%,91.4%
+F,val,18354,70383,7.67,5.6%,98.2%,98.2%
+F,test,40436,165824,8.2,5.5%,99.8%,99.8%

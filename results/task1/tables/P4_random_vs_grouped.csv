@@ -1,0 +1,5 @@
+Split,Macro-F1
+Random stratified 70/30,0.627
+"Grouped by Destination IP (4 folds, 1 test fold)",0.5491
+"Grouped by Source IP + capture day (4 folds, 1 test fold)",0.5182
+"Grouped by Source IP + capture hour (4 folds, 1 test fold)",0.5374

@@ -1,0 +1,65 @@
+Column,missing
+Subflow Fwd Bytes,9
+Subflow Bwd Packets,9
+Subflow Bwd Bytes,9
+Init_Win_bytes_forward,9
+Init_Win_bytes_backward,9
+act_data_pkt_fwd,9
+min_seg_size_forward,9
+Active Mean,9
+Active Std,9
+Label,9
+Idle Max,9
+Idle Min,9
+Idle Mean,9
+Active Min,9
+Active Max,9
+Idle Std,9
+Bwd Avg Bulk Rate,9
+Fwd Avg Bytes/Bulk,9
+Fwd Avg Bulk Rate,9
+Fwd Avg Packets/Bulk,9
+Subflow Fwd Packets,9
+Bwd Avg Packets/Bulk,9
+Bwd Avg Bytes/Bulk,9
+ECE Flag Count,8
+CWE Flag Count,8
+Fwd Header Length.1,8
+Down/Up Ratio,8
+Average Packet Size,8
+Avg Bwd Segment Size,8
+Avg Fwd Segment Size,8
+RST Flag Count,6
+PSH Flag Count,6
+Packet Length Std,6
+Packet Length Variance,6
+FIN Flag Count,6
+SYN Flag Count,6
+ACK Flag Count,6
+URG Flag Count,6
+Bwd Packets/s,4
+Min Packet Length,4
+Max Packet Length,4
+Packet Length Mean,4
+Fwd URG Flags,3
+Bwd IAT Min,3
+Bwd IAT Max,3
+Fwd PSH Flags,3
+Bwd Header Length,3
+Fwd Packets/s,3
+Bwd PSH Flags,3
+Fwd Header Length,3
+Bwd URG Flags,3
+Bwd IAT Std,2
+Fwd IAT Std,2
+Fwd IAT Mean,2
+Fwd IAT Total,2
+Bwd IAT Mean,2
+Flow IAT Min,2
+Bwd IAT Total,2
+Fwd IAT Min,2
+Fwd IAT Max,2
+Flow ID,2
+Flow IAT Max,1
+Flow IAT Mean,1
+Flow IAT Std,1

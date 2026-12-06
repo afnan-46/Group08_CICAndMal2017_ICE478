@@ -1,0 +1,265 @@
+{
+  "rows_with_text_in_numeric_columns": 6,
+  "text_values_are_class_names": true,
+  "n_measurement_features": 77,
+  "Columns with missing values": 64,
+  "Missing cells": 377,
+  "Infinite cells": 0,
+  "Features with negative values": 7,
+  "Constant features": 8,
+  "Near-constant features (>99.9% one value)": 5,
+  "Exact duplicate rows (all columns)": 0,
+  "Duplicate rows ignoring identifiers": 94,
+  "label_prefix_equals_category_share": 0.984,
+  "label_category_mismatch_rows": 3237,
+  "label_equals_category_share": 0.0667,
+  "label_unique_values": 45,
+  "families_total": 45,
+  "families_per_class": {
+    "Adware": 10,
+    "Benign": 3,
+    "Ransomware": 10,
+    "SMSmalware": 11,
+    "Scareware": 11
+  },
+  "flows_per_family_min_max": [
+    4500,
+    4500
+  ],
+  "rows_in_repeated_vectors": 30010,
+  "rows_in_conflicting_vectors": 17126,
+  "conflicting_vector_groups": 7403,
+  "conflicting_rows_share": 0.0846,
+  "accuracy_ceiling_from_conflicts": 0.9634,
+  "class_counts": {
+    "Scareware": 49500,
+    "SMSmalware": 49500,
+    "Ransomware": 45000,
+    "Adware": 45000,
+    "Benign": 13500
+  },
+  "imbalance_ratio": 3.67,
+  "top_anova_features": [
+    "Idle Std",
+    "Fwd IAT Total",
+    "Bwd IAT Total",
+    "ACK Flag Count",
+    "Flow Duration",
+    "PSH Flag Count",
+    "Init_Win_bytes_forward",
+    "Bwd Packet Length Max"
+  ],
+  "pairs_abs_r_ge_095": 38,
+  "suggested_redundant_drops": [
+    "Active Max",
+    "Active Min",
+    "Average Packet Size",
+    "Avg Bwd Segment Size",
+    "Avg Fwd Segment Size",
+    "Bwd IAT Max",
+    "Bwd IAT Mean",
+    "Flow IAT Max",
+    "Flow IAT Mean",
+    "Fwd Header Length.1",
+    "Fwd IAT Max",
+    "Fwd IAT Mean",
+    "Fwd Packets/s",
+    "Fwd URG Flags",
+    "Idle Max",
+    "Idle Mean",
+    "Idle Min",
+    "Idle Std",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "SYN Flag Count",
+    "Subflow Bwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Fwd Packets"
+  ],
+  "pca_components_for_90pct": 11,
+  "graph_hosts": 5639,
+  "graph_unique_host_pairs": 10552,
+  "graph_unique_sources": 812,
+  "graph_unique_destinations": 5610,
+  "share_of_flows_from_top3_sources": 0.9694,
+  "share_of_flows_at_class_pure_destinations": 0.0734,
+  "timestamp_parsed_share": 0.879,
+  "timestamp_range": [
+    "2017-06-13 01:00:06",
+    "2017-08-31 12:10:34"
+  ],
+  "leakage_test_macro_f1": {
+    "Identifiers only": 0.9278,
+    "Measurement features only": 0.627,
+    "Capture time only": 0.8723,
+    "Destination port + protocol only": 0.2379
+  },
+  "grouping_keys": [
+    {
+      "Key": "Source IP",
+      "Groups": 812,
+      "Flows in single-class groups": 0.0114,
+      "All classes in every test fold": false,
+      "Smallest class count in a test fold": 0,
+      "Largest usable fold count (5/4/3)": 0,
+      "Smallest class count at that fold count": 0
+    },
+    {
+      "Key": "Destination IP",
+      "Groups": 5610,
+      "Flows in single-class groups": 0.0719,
+      "All classes in every test fold": true,
+      "Smallest class count in a test fold": 1871,
+      "Largest usable fold count (5/4/3)": 5,
+      "Smallest class count at that fold count": 1871
+    },
+    {
+      "Key": "Capture day",
+      "Groups": 40,
+      "Flows in single-class groups": 0.4885,
+      "All classes in every test fold": false,
+      "Smallest class count in a test fold": 0,
+      "Largest usable fold count (5/4/3)": 0,
+      "Smallest class count at that fold count": 0
+    },
+    {
+      "Key": "Source IP + capture day",
+      "Groups": 1124,
+      "Flows in single-class groups": 0.5855,
+      "All classes in every test fold": true,
+      "Smallest class count in a test fold": 15,
+      "Largest usable fold count (5/4/3)": 5,
+      "Smallest class count at that fold count": 15
+    },
+    {
+      "Key": "Source IP + capture hour",
+      "Groups": 2009,
+      "Flows in single-class groups": 0.6874,
+      "All classes in every test fold": true,
+      "Smallest class count in a test fold": 532,
+      "Largest usable fold count (5/4/3)": 5,
+      "Smallest class count at that fold count": 532
+    },
+    {
+      "Key": "Malware family",
+      "Groups": 45,
+      "Flows in single-class groups": 1.0,
+      "All classes in every test fold": false,
+      "Smallest class count in a test fold": 0,
+      "Largest usable fold count (5/4/3)": 0,
+      "Smallest class count at that fold count": 0
+    }
+  ],
+  "random_vs_grouped_macro_f1": {
+    "Random stratified 70/30": 0.627,
+    "Grouped by Destination IP (4 folds, 1 test fold)": 0.5491,
+    "Grouped by Source IP + capture day (4 folds, 1 test fold)": 0.5182,
+    "Grouped by Source IP + capture hour (4 folds, 1 test fold)": 0.5374
+  },
+  "conflicts_by_packets": [
+    {
+      "packets": "1",
+      "flows": "2",
+      "conflicting_share": "0.0",
+      "share_of_all_flows": "0.0"
+    },
+    {
+      "packets": "2",
+      "flows": "8002",
+      "conflicting_share": "0.0056",
+      "share_of_all_flows": "0.0395"
+    },
+    {
+      "packets": "3-5",
+      "flows": "5104",
+      "conflicting_share": "0.0217",
+      "share_of_all_flows": "0.0252"
+    },
+    {
+      "packets": "6-20",
+      "flows": "87839",
+      "conflicting_share": "0.0887",
+      "share_of_all_flows": "0.4338"
+    },
+    {
+      "packets": ">20",
+      "flows": "101553",
+      "conflicting_share": "0.0904",
+      "share_of_all_flows": "0.5015"
+    }
+  ],
+  "share_flows_le2_packets": 0.0395,
+  "dataset_comparison": [
+    {
+      "File": "CIC-AndMal2017_preprocess.csv",
+      "Rows": 202500,
+      "Columns": 87,
+      "Target": "category",
+      "Classes": 5,
+      "Majority:minority": 3.67,
+      "Exact duplicates (%)": 0.0,
+      "Missing cells": 371,
+      "Has IP columns": true
+    },
+    {
+      "File": "CIC-AndMal2017_preprocess_v2.csv",
+      "Rows": 426735,
+      "Columns": 81,
+      "Target": "Binary_Label",
+      "Classes": 2,
+      "Majority:minority": 1.84,
+      "Exact duplicates (%)": 0.0,
+      "Missing cells": 0,
+      "Has IP columns": false
+    },
+    {
+      "File": "cic_maldroid_2020_dataset.csv",
+      "Rows": 11598,
+      "Columns": 471,
+      "Target": "Class",
+      "Classes": 5,
+      "Majority:minority": 3.12,
+      "Exact duplicates (%)": 0.62,
+      "Missing cells": 0,
+      "Has IP columns": false
+    },
+    {
+      "File": "drebin_dataset.csv",
+      "Rows": 15036,
+      "Columns": 216,
+      "Target": "class",
+      "Classes": 2,
+      "Majority:minority": 1.7,
+      "Exact duplicates (%)": 51.71,
+      "Missing cells": 0,
+      "Has IP columns": false
+    }
+  ],
+  "cleaning_rules": [
+    [
+      "Drop rows with text in numeric columns",
+      202494
+    ],
+    [
+      "Drop rows without a target",
+      202494
+    ],
+    [
+      "Drop exact duplicates of features + target",
+      193699
+    ]
+  ],
+  "columns_never_used_as_features": [
+    "Flow ID",
+    "Source IP",
+    "Destination IP",
+    "Source Port",
+    "Timestamp",
+    "Label",
+    "family"
+  ],
+  "model_feature_count": 69,
+  "clean_rows": 193699,
+  "clean_fingerprint": "ffd753e539"
+}

@@ -1,0 +1,10 @@
+Item,Value
+Source file,CIC-AndMal2017_preprocess.csv
+Rows,202500
+Columns,87
+Numeric columns,76
+Text columns,11
+Identifier columns,"Flow ID, Source IP, Destination IP, Source Port, Timestamp"
+Target,category
+Classes,5
+Memory (MB),258.0
