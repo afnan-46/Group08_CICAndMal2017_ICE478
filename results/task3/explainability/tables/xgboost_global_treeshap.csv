@@ -1,0 +1,47 @@
+Feature,Mean |SHAP|
+Active Mean,0.22386666
+Init_Win_bytes_backward,0.19928683
+Active Std,0.18338929
+Fwd IAT Min,0.1361342
+Down/Up Ratio,0.117314674
+Fwd Packet Length Max,0.10794055
+Bwd IAT Min,0.10195816
+Bwd Packet Length Std,0.09319296
+Total Length of Fwd Packets,0.09196652
+Fwd IAT Total,0.09056517
+PSH Flag Count,0.08280549
+Max Packet Length,0.079105444
+Packet Length Mean,0.07850512
+Fwd IAT Std,0.07797303
+Bwd Packet Length Mean,0.076392695
+Fwd Packet Length Std,0.075776815
+Bwd IAT Total,0.07462493
+Total Length of Bwd Packets,0.07349163
+Init_Win_bytes_forward,0.06557843
+Flow Duration,0.061094962
+Bwd Header Length,0.060510453
+Flow IAT Min,0.055733714
+Flow IAT Std,0.05476797
+Bwd IAT Std,0.053061787
+Bwd Packet Length Max,0.05298208
+Fwd Packet Length Mean,0.049638078
+Bwd Packets/s,0.048170056
+min_seg_size_forward,0.04698998
+Min Packet Length,0.046759836
+Flow Bytes/s,0.045568828
+Flow Packets/s,0.043621846
+Total Backward Packets,0.04210986
+Fwd PSH Flags,0.039141193
+Fwd Header Length,0.037475362
+act_data_pkt_fwd,0.03657495
+Total Fwd Packets,0.035767138
+Bwd Packet Length Min,0.025051272
+Fwd Packet Length Min,0.013668556
+ACK Flag Count,0.0032642982
+Init_Win_bytes_forward missing,0.003204831
+URG Flag Count,0.0027859812
+Init_Win_bytes_backward missing,0.0018778994
+FIN Flag Count,1.6350614e-05
+Bwd URG Flags,0.0
+Bwd PSH Flags,0.0
+RST Flag Count,0.0

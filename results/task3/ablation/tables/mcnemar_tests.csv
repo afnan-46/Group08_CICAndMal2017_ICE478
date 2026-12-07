@@ -1,0 +1,5 @@
+Protocol,FlowSAGE v2 vs,Only FlowSAGE right,Only other right,Chi-square,p-value,Verdict (alpha 0.05)
+S,XGBoost,5773,3963,336.12,4.46e-75,"significant, FlowSAGE better"
+S,"Same model, no graph",8192,2469,3071.13,0.00e+00,"significant, FlowSAGE better"
+F,Random Forest,10279,5599,1378.83,8.38e-302,"significant, FlowSAGE better"
+F,"Same model, no graph",11945,3319,4873.6,0.00e+00,"significant, FlowSAGE better"

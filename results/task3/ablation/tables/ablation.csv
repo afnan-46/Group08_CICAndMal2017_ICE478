@@ -1,0 +1,21 @@
+Protocol,Variant,kind,W,K,weighted,hops,Best epoch,Train time (s),Val macro-F1,Test macro-F1,Test accuracy
+S,"Final candidate (60 s, K=5, 2 hops)",window,60,5,False,2,31.0,160.1,0.6786,0.6627,0.6322
+S,Graph off (control),window,60,5,False,0,53.0,121.3,0.5256,0.52,0.5053
+S,1 hop,window,60,5,False,1,57.0,159.4,0.6753,0.6672,0.6363
+S,3 hops,window,60,5,False,3,48.0,263.1,0.6783,0.665,0.6338
+S,Window 30 s,window,30,5,False,2,55.0,221.6,0.6294,0.6224,0.5973
+S,Window 120 s,window,120,5,False,2,34.0,163.2,0.7197,0.7077,0.675
+S,Window 300 s,window,300,5,False,2,26.0,120.8,0.7485,0.7348,0.7023
+S,K = 2 per side,window,60,2,False,2,59.0,208.5,0.6767,0.6649,0.6344
+S,K = 10 per side,window,60,10,False,2,32.0,138.2,0.666,0.6565,0.6263
+S,Time-weighted edges,window,60,5,True,2,34.0,146.0,0.6718,0.6674,0.6378
+S,k-NN feature graph (k = 10),knn,60,5,False,2,59.0,205.8,0.5322,0.5278,0.5148
+S,"XGBoost, own features",window,60,5,False,2,,68.1,0.6598,0.6545,0.64
+S,XGBoost + neighbour features,window,60,5,False,2,,126.7,0.6805,0.67,0.6435
+F,"Final candidate (60 s, K=5, 2 hops)",window,60,5,False,2,16.0,91.7,0.498,0.6125,0.5807
+F,Graph off (control),window,60,5,False,0,11.0,37.1,0.411,0.4262,0.4047
+F,1 hop,window,60,5,False,1,27.0,92.0,0.484,0.5964,0.5605
+F,Window 120 s,window,120,5,False,2,19.0,90.7,0.5063,0.6302,0.6026
+F,k-NN feature graph (k = 10),knn,60,5,False,2,6.0,47.7,0.4208,0.4151,0.403
+F,"Random Forest, own features",window,60,5,False,2,,111.1,0.4231,0.5007,0.5023
+F,Random Forest + neighbour features,window,60,5,False,2,,292.3,0.4839,0.5791,0.5518

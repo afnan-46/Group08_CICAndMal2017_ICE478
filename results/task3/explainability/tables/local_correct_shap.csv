@@ -1,0 +1,13 @@
+Feature,SHAP,Case
+2-hop mean: Bwd Packet Length Max,0.14767896453410687,correct
+1-hop mean: Bwd Packet Length Max,0.07800678377377987,correct
+2-hop mean: Bwd Packet Length Std,0.07284991964019646,correct
+2-hop mean: Flow Bytes/s,0.06346618069840702,correct
+2-hop mean: Packet Length Mean,0.06161908759032667,correct
+2-hop mean: Total Fwd Packets,-0.05363633047939478,correct
+2-hop mean: Total Length of Bwd Packets,-0.05309671704457108,correct
+2-hop mean: min_seg_size_forward,0.0461775334339491,correct
+1-hop mean: Init_Win_bytes_forward,-0.044826936825086414,correct
+2-hop mean: Bwd Packet Length Mean,-0.040362856373293045,correct
+1-hop mean: Fwd Packet Length Min,0.03755137765699235,correct
+1-hop mean: act_data_pkt_fwd,0.03665506841602257,correct

@@ -1,0 +1,7 @@
+,,Val macro-F1,Val macro-F1,Test Macro-F1,Test Macro-F1,Test Accuracy,Test Accuracy,Test Weighted-F1,Test Weighted-F1,Test ROC-AUC (OvR macro),Test ROC-AUC (OvR macro),Test Recall Adware,Test Recall Adware,Test Recall Benign,Test Recall Benign,Test Recall Ransomware,Test Recall Ransomware,Test Recall SMSmalware,Test Recall SMSmalware,Test Recall Scareware,Test Recall Scareware
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Protocol,Model,,,,,,,,,,,,,,,,,,,,
+F,FlowSAGE v2 (graph),0.5071,0.0015,0.6394,0.0172,0.6078,0.0199,0.6051,0.019,0.874,0.0073,0.5013,0.0724,0.9462,0.019,0.569,0.0432,0.7829,0.005,0.4099,0.0267
+F,"Same model, no graph",0.4082,0.0073,0.4294,0.0124,0.408,0.0105,0.4027,0.0139,0.74,0.008,0.1467,0.0126,0.8548,0.0247,0.3335,0.0517,0.6238,0.0228,0.3059,0.0268
+S,FlowSAGE v2 (graph),0.7495,0.001,0.7386,0.004,0.7055,0.0041,0.7058,0.004,0.9235,0.0012,0.6722,0.0245,0.986,0.0022,0.7427,0.0081,0.6617,0.0134,0.6615,0.0146
+S,"Same model, no graph",0.5242,0.0012,0.5182,0.0029,0.5028,0.0027,0.5001,0.0025,0.8134,0.0015,0.4834,0.0142,0.9848,0.0041,0.5115,0.0328,0.4347,0.0132,0.4374,0.0317

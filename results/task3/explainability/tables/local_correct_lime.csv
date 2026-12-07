@@ -1,0 +1,13 @@
+Condition,LIME weight,Case
+2-hop mean: Bwd Header Length <= -0.12,0.06727496831044513,correct
+own: URG Flag Count <= -0.14,-0.06245156086453277,correct
+2-hop mean: Packet Length Mean <= -0.03,0.055635233258552935,correct
+1-hop mean: Fwd Packet Length Std <= -0.04,0.04999143631785632,correct
+2-hop mean: Total Fwd Packets <= -0.21,-0.04848835377817222,correct
+1-hop mean: Bwd Packet Length Mean <= -0.09,-0.04591738889325142,correct
+own: FIN Flag Count <= -0.02,0.04448810769458928,correct
+2-hop mean: Fwd IAT Min > 0.18,-0.04317967299240178,correct
+2-hop mean: URG Flag Count <= -0.14,0.039685483986661066,correct
+own: Packet Length Mean <= -0.25,-0.039091821505901084,correct
+2-hop mean: Fwd Packet Length Max <= -0.04,-0.03497473972826582,correct
+2-hop mean: Max Packet Length <= 0.02,-0.03228375835207388,correct

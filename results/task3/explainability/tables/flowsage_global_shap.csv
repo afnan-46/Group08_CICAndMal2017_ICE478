@@ -1,0 +1,139 @@
+Feature,Mean |SHAP|
+2-hop mean: Max Packet Length,0.06588452705404953
+2-hop mean: Min Packet Length,0.06338208395903694
+2-hop mean: Active Mean,0.06199807538421871
+2-hop mean: ACK Flag Count,0.06160475958839997
+2-hop mean: Fwd Packet Length Max,0.05661310725519105
+2-hop mean: Flow Packets/s,0.05421887583307559
+2-hop mean: Bwd Packet Length Std,0.05250758980013687
+2-hop mean: Packet Length Mean,0.05242115847559257
+2-hop mean: Fwd PSH Flags,0.052129567951280355
+2-hop mean: Down/Up Ratio,0.05134730435776986
+2-hop mean: Bwd Packets/s,0.051337818493063056
+1-hop mean: Max Packet Length,0.050821581230684226
+own: Active Mean,0.05059708707660597
+2-hop mean: Init_Win_bytes_forward,0.050026824854763015
+2-hop mean: Fwd Packet Length Std,0.04945852116885047
+2-hop mean: Fwd Header Length,0.049436495019850674
+2-hop mean: Total Fwd Packets,0.049140970786447524
+2-hop mean: Total Backward Packets,0.048978909875247945
+2-hop mean: Bwd IAT Min,0.04789835100583539
+2-hop mean: PSH Flag Count,0.047487646333924306
+2-hop mean: Bwd Packet Length Mean,0.047135954072766856
+1-hop mean: Active Mean,0.047108928558676814
+2-hop mean: Flow Bytes/s,0.04694123552558611
+1-hop mean: Active Std,0.04638014363557629
+2-hop mean: Active Std,0.04624238568893027
+2-hop mean: Fwd IAT Min,0.045881138324320926
+1-hop mean: Min Packet Length,0.04553627237238429
+own: Active Std,0.04542390608885107
+2-hop mean: Bwd Header Length,0.045108902973132796
+2-hop mean: act_data_pkt_fwd,0.044992031510028306
+2-hop mean: Bwd IAT Total,0.044464208927344345
+own: Fwd PSH Flags,0.04438432144391338
+2-hop mean: Flow IAT Min,0.043887874332354415
+2-hop mean: min_seg_size_forward,0.04380162675841843
+1-hop mean: Flow Duration,0.04375749499307917
+1-hop mean: PSH Flag Count,0.04322294094371671
+1-hop mean: Fwd Packet Length Max,0.04292696153964902
+2-hop mean: Total Length of Bwd Packets,0.04227087913727498
+own: PSH Flag Count,0.04146681814783761
+2-hop mean: Fwd Packet Length Mean,0.04126943141527351
+1-hop mean: Bwd IAT Total,0.04097245217039555
+2-hop mean: Flow Duration,0.040892800977377346
+2-hop mean: Bwd IAT Std,0.040835814900454674
+2-hop mean: Fwd IAT Total,0.04082032282672736
+2-hop mean: Fwd IAT Std,0.040607138501636636
+1-hop mean: Init_Win_bytes_forward,0.040359653820590806
+1-hop mean: Fwd Header Length,0.040159678590656424
+2-hop mean: Fwd Packet Length Min,0.040158409149177635
+2-hop mean: Init_Win_bytes_forward missing,0.04010768385120432
+2-hop mean: Bwd Packet Length Max,0.040040763908152394
+1-hop mean: Flow Packets/s,0.03991714655146208
+1-hop mean: Bwd Packets/s,0.03979809706038255
+1-hop mean: Flow IAT Std,0.03974362221666564
+1-hop mean: Total Length of Fwd Packets,0.03938991663642793
+1-hop mean: Bwd Packet Length Std,0.03934221282143461
+1-hop mean: Total Backward Packets,0.0391762981543859
+1-hop mean: Fwd IAT Std,0.03913687716975495
+1-hop mean: Bwd IAT Std,0.03902876893279506
+own: Bwd Packet Length Min,0.03900910311466417
+1-hop mean: Bwd Packet Length Max,0.038930624709309226
+1-hop mean: Flow IAT Min,0.03879370458273556
+own: Fwd Packet Length Mean,0.038771520412228595
+2-hop mean: Total Length of Fwd Packets,0.03869546011270684
+1-hop mean: Packet Length Mean,0.038677049303104075
+1-hop mean: Bwd Header Length,0.038514218478151244
+own: Total Length of Fwd Packets,0.03848392719390655
+own: Packet Length Mean,0.03842823699796127
+1-hop mean: Init_Win_bytes_backward missing,0.03797452145074951
+1-hop mean: URG Flag Count,0.03784654598683995
+1-hop mean: min_seg_size_forward,0.03783439178289596
+own: Down/Up Ratio,0.03780535066688669
+1-hop mean: Fwd Packet Length Mean,0.03779192106373673
+2-hop mean: Init_Win_bytes_backward missing,0.037739098458400185
+1-hop mean: ACK Flag Count,0.037707201528170115
+1-hop mean: act_data_pkt_fwd,0.03744840546297877
+own: Flow IAT Std,0.03720482672415351
+1-hop mean: Fwd PSH Flags,0.037083430230320694
+own: Bwd Packets/s,0.03697168004069946
+own: min_seg_size_forward,0.0368944101228693
+1-hop mean: Bwd Packet Length Mean,0.03688176795982363
+1-hop mean: Fwd IAT Min,0.036824945119996545
+own: Init_Win_bytes_backward,0.03682493561938384
+2-hop mean: Init_Win_bytes_backward,0.036691602648051276
+own: Flow Bytes/s,0.036632520095449775
+1-hop mean: Fwd Packet Length Min,0.03662714458720402
+own: Bwd IAT Total,0.03654459999148292
+1-hop mean: Fwd Packet Length Std,0.03654006012699695
+own: Fwd Packet Length Max,0.03652558698709735
+1-hop mean: Total Fwd Packets,0.03630113538535184
+own: Fwd Packet Length Min,0.03628404254247325
+own: act_data_pkt_fwd,0.03626779763873266
+own: Flow Duration,0.03588615127811993
+own: Bwd IAT Min,0.035807813644631266
+own: Min Packet Length,0.03576942847877402
+1-hop mean: Total Length of Bwd Packets,0.03563224661401867
+own: Init_Win_bytes_forward,0.035499185758201164
+1-hop mean: Bwd IAT Min,0.035425888277163864
+2-hop mean: Flow IAT Std,0.035382981894169274
+2-hop mean: Bwd Packet Length Min,0.03530838904007261
+own: Max Packet Length,0.03530705093486043
+own: Fwd IAT Min,0.035243654969642116
+own: Bwd IAT Std,0.03518967383410259
+own: Total Fwd Packets,0.03507471820405182
+1-hop mean: Init_Win_bytes_backward,0.03493909224473791
+own: Fwd Packet Length Std,0.034757141999344716
+2-hop mean: URG Flag Count,0.03467869849848187
+1-hop mean: Fwd IAT Total,0.034378512110695765
+own: Fwd IAT Total,0.03436983999487784
+own: Init_Win_bytes_forward missing,0.034275957107180066
+own: Total Backward Packets,0.03416497669336968
+own: Fwd IAT Std,0.034048418595654266
+own: Flow IAT Min,0.03394047448269281
+own: Bwd Header Length,0.03389938637881576
+own: Bwd Packet Length Std,0.033734986441004075
+own: Total Length of Bwd Packets,0.03371927869807383
+own: URG Flag Count,0.03349335162808676
+1-hop mean: Bwd Packet Length Min,0.033374840644609084
+own: Fwd Header Length,0.03336848969111059
+own: Init_Win_bytes_backward missing,0.03329807303573453
+1-hop mean: Flow Bytes/s,0.03327306212475031
+1-hop mean: Down/Up Ratio,0.03317019401964822
+own: Bwd Packet Length Max,0.03312128400398659
+own: ACK Flag Count,0.03290785616981003
+own: Flow Packets/s,0.03249015963057222
+1-hop mean: Init_Win_bytes_forward missing,0.0318868329062895
+own: Bwd Packet Length Mean,0.03183145452285758
+2-hop mean: FIN Flag Count,0.01764468846521522
+1-hop mean: FIN Flag Count,0.01358444406126447
+own: Bwd URG Flags,0.0
+own: Bwd PSH Flags,0.0
+1-hop mean: Bwd PSH Flags,0.0
+1-hop mean: Bwd URG Flags,0.0
+own: RST Flag Count,0.0
+own: FIN Flag Count,0.0
+1-hop mean: RST Flag Count,0.0
+2-hop mean: Bwd URG Flags,0.0
+2-hop mean: Bwd PSH Flags,0.0
+2-hop mean: RST Flag Count,0.0

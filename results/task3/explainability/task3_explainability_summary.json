@@ -1,0 +1,188 @@
+{
+  "final_cfg": {
+    "kind": "window",
+    "W": 60,
+    "K": 5,
+    "weighted": false,
+    "hops": 2
+  },
+  "test_macro_f1": 0.6627,
+  "block_shares": [
+    {
+      "Block": "own",
+      "Share of total |SHAP|": 0.296
+    },
+    {
+      "Block": "1-hop mean",
+      "Share of total |SHAP|": 0.319
+    },
+    {
+      "Block": "2-hop mean",
+      "Share of total |SHAP|": 0.384
+    }
+  ],
+  "flowsage_top15": [
+    {
+      "Feature": "2-hop mean: Max Packet Length",
+      "Mean |SHAP|": 0.06588452705404953
+    },
+    {
+      "Feature": "2-hop mean: Min Packet Length",
+      "Mean |SHAP|": 0.06338208395903694
+    },
+    {
+      "Feature": "2-hop mean: Active Mean",
+      "Mean |SHAP|": 0.06199807538421871
+    },
+    {
+      "Feature": "2-hop mean: ACK Flag Count",
+      "Mean |SHAP|": 0.06160475958839997
+    },
+    {
+      "Feature": "2-hop mean: Fwd Packet Length Max",
+      "Mean |SHAP|": 0.05661310725519105
+    },
+    {
+      "Feature": "2-hop mean: Flow Packets/s",
+      "Mean |SHAP|": 0.05421887583307559
+    },
+    {
+      "Feature": "2-hop mean: Bwd Packet Length Std",
+      "Mean |SHAP|": 0.05250758980013687
+    },
+    {
+      "Feature": "2-hop mean: Packet Length Mean",
+      "Mean |SHAP|": 0.05242115847559257
+    },
+    {
+      "Feature": "2-hop mean: Fwd PSH Flags",
+      "Mean |SHAP|": 0.052129567951280355
+    },
+    {
+      "Feature": "2-hop mean: Down/Up Ratio",
+      "Mean |SHAP|": 0.05134730435776986
+    },
+    {
+      "Feature": "2-hop mean: Bwd Packets/s",
+      "Mean |SHAP|": 0.051337818493063056
+    },
+    {
+      "Feature": "1-hop mean: Max Packet Length",
+      "Mean |SHAP|": 0.050821581230684226
+    },
+    {
+      "Feature": "own: Active Mean",
+      "Mean |SHAP|": 0.05059708707660597
+    },
+    {
+      "Feature": "2-hop mean: Init_Win_bytes_forward",
+      "Mean |SHAP|": 0.050026824854763015
+    },
+    {
+      "Feature": "2-hop mean: Fwd Packet Length Std",
+      "Mean |SHAP|": 0.04945852116885047
+    }
+  ],
+  "xgboost_top15": [
+    {
+      "Feature": "Active Mean",
+      "Mean |SHAP|": 0.22386665642261505
+    },
+    {
+      "Feature": "Init_Win_bytes_backward",
+      "Mean |SHAP|": 0.1992868334054947
+    },
+    {
+      "Feature": "Active Std",
+      "Mean |SHAP|": 0.18338929116725922
+    },
+    {
+      "Feature": "Fwd IAT Min",
+      "Mean |SHAP|": 0.13613420724868774
+    },
+    {
+      "Feature": "Down/Up Ratio",
+      "Mean |SHAP|": 0.11731467396020889
+    },
+    {
+      "Feature": "Fwd Packet Length Max",
+      "Mean |SHAP|": 0.10794054716825485
+    },
+    {
+      "Feature": "Bwd IAT Min",
+      "Mean |SHAP|": 0.10195816308259964
+    },
+    {
+      "Feature": "Bwd Packet Length Std",
+      "Mean |SHAP|": 0.09319295734167099
+    },
+    {
+      "Feature": "Total Length of Fwd Packets",
+      "Mean |SHAP|": 0.09196651726961136
+    },
+    {
+      "Feature": "Fwd IAT Total",
+      "Mean |SHAP|": 0.09056516736745834
+    },
+    {
+      "Feature": "PSH Flag Count",
+      "Mean |SHAP|": 0.08280549198389053
+    },
+    {
+      "Feature": "Max Packet Length",
+      "Mean |SHAP|": 0.079105444252491
+    },
+    {
+      "Feature": "Packet Length Mean",
+      "Mean |SHAP|": 0.07850512117147446
+    },
+    {
+      "Feature": "Fwd IAT Std",
+      "Mean |SHAP|": 0.07797303050756454
+    },
+    {
+      "Feature": "Bwd Packet Length Mean",
+      "Mean |SHAP|": 0.07639269530773163
+    }
+  ],
+  "cases": [
+    {
+      "Case": "correct",
+      "Test row": 12589,
+      "True class": "Adware",
+      "Predicted": "Adware",
+      "Confidence": 1.0,
+      "Family": "Gooligan",
+      "Neighbours": 7,
+      "Neighbour true classes": {
+        "Adware": 7
+      }
+    },
+    {
+      "Case": "wrong",
+      "Test row": 20864,
+      "True class": "Adware",
+      "Predicted": "Scareware",
+      "Confidence": 0.952,
+      "Family": "Ewind",
+      "Neighbours": 8,
+      "Neighbour true classes": {
+        "Adware": 8
+      }
+    }
+  ],
+  "local": [
+    {
+      "Case": "correct",
+      "Own-flow share of |SHAP|": 0.218,
+      "Top SHAP input": "2-hop mean: Bwd Packet Length Max",
+      "Top LIME condition": "2-hop mean: Bwd Header Length <= -0.12"
+    },
+    {
+      "Case": "wrong",
+      "Own-flow share of |SHAP|": 0.174,
+      "Top SHAP input": "2-hop mean: Min Packet Length",
+      "Top LIME condition": "own: FIN Flag Count <= -0.02"
+    }
+  ]
+}

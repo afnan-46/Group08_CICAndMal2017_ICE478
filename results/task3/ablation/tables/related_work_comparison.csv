@@ -1,0 +1,7 @@
+Study,Split,Accuracy,Macro-F1
+"Bui et al. (2025), GIN on traffic windows",not stated,0.9894,
+"Ours, flow-level ceiling (Task 1)",any,0.9634,
+"Ours, best baseline (XGBoost)",Protocol S,0.64,0.6545
+"Ours, FlowSAGE v2 (mean of 3 seeds)",Protocol S,0.7055,0.7386
+"Ours, best baseline (Random Forest)",Protocol F,0.5023,0.5007
+"Ours, FlowSAGE v2 (mean of 3 seeds)",Protocol F,0.6078,0.6394

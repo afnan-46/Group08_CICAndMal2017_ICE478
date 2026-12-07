@@ -1,0 +1,13 @@
+Feature,SHAP,Case
+2-hop mean: Min Packet Length,0.12354387908256362,wrong
+2-hop mean: Total Fwd Packets,0.09661965126905138,wrong
+2-hop mean: Bwd Packet Length Mean,0.09505114894676918,wrong
+2-hop mean: min_seg_size_forward,0.08108516430053678,wrong
+2-hop mean: Total Length of Bwd Packets,0.07659679815115424,wrong
+2-hop mean: Fwd IAT Min,0.06722628439519218,wrong
+2-hop mean: Fwd Packet Length Std,0.06134522529647666,wrong
+2-hop mean: Down/Up Ratio,0.05492584356231286,wrong
+2-hop mean: Fwd Packet Length Max,-0.05327881522605524,wrong
+1-hop mean: Packet Length Mean,-0.05261549486659976,wrong
+2-hop mean: Bwd IAT Min,0.05137007716615511,wrong
+1-hop mean: Fwd Packet Length Max,-0.048666396010667495,wrong

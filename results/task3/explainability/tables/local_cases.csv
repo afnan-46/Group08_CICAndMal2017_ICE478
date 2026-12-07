@@ -1,0 +1,3 @@
+Case,Test row,True class,Predicted,Confidence,Family,Neighbours,Neighbour true classes
+correct,12589,Adware,Adware,1.0,Gooligan,7,{'Adware': 7}
+wrong,20864,Adware,Scareware,0.952,Ewind,8,{'Adware': 8}

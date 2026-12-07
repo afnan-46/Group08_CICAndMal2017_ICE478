@@ -1,0 +1,13 @@
+Condition,LIME weight,Case
+own: FIN Flag Count <= -0.02,0.10440974708584665,wrong
+own: URG Flag Count <= -0.14,0.08394953982991105,wrong
+-0.46 < 2-hop mean: ACK Flag Count <= -0.27,-0.07956312268507229,wrong
+2-hop mean: Bwd Header Length <= -0.12,-0.05327601975489851,wrong
+2-hop mean: Fwd Packet Length Max > 0.34,-0.05174958682535059,wrong
+2-hop mean: Bwd Packet Length Mean <= -0.07,0.04703109137676215,wrong
+1-hop mean: Fwd Packet Length Max > 0.37,-0.04493707203745973,wrong
+own: Min Packet Length <= -0.34,-0.03914725862410278,wrong
+2-hop mean: Bwd Packet Length Min > 0.07,0.036635529745624056,wrong
+2-hop mean: Fwd IAT Min > 0.18,0.03651800597037257,wrong
+2-hop mean: Init_Win_bytes_forward missing > 0.11,-0.035738331215046194,wrong
+0.28 < 2-hop mean: Init_Win_bytes_forward <= 0.44,0.03341666710437509,wrong
