@@ -1,15 +1,6 @@
 # Graph Neural Networks for Android Malware Detection on CIC-AndMal2017
 
-**ICE478 Machine Learning · Group 08 (ML-GRP-8) · East West University · Fall 2026**
-**Track 1: Graph Neural Network**: each network flow is a node, flows from the same phone within a short time window are linked, and the model classifies every flow into one of five classes.
-
-| Member | Student ID |
-|---|---|
-| Sofikul Islam Suvo | 2023-1-50-009 |
-| Sk Faysal Mahamud | 2021-2-50-007 |
-| HasnaHena | 2022-3-50-007 |
-
-Course teacher: Dr. Raihan Ul Islam
+A graph neural network that classifies Android malware from network traffic. Each network flow is a node, flows from the same phone within a short time window are linked, and the model classifies every flow into one of five classes: Adware, Ransomware, Scareware, SMS malware or Benign.
 
 ---
 
@@ -28,7 +19,7 @@ None of the five GNN papers we reviewed tests on unseen malware families, and no
 ## Repository layout
 
 ```
-Group08_CICAndMal2017_ICE478/
+flowsage-android-malware/
 ├── README.md
 ├── code/
 │   ├── task1/Group08_CICAndMal2017_task1_eda.ipynb                     # EDA (A–H) + host graph, leakage, label and split checks
